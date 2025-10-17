@@ -1,0 +1,22 @@
+START
+
+Initialize voice assistant system
+Connect to Arduino via Serial port
+
+WHILE system is running:
+    LISTEN for user input (text or voice)
+    PARSE user input into intent/command
+    IF command matches known action:
+        IF it requires Arduino sensor:
+            SEND command via Serial (e.g., TEMP, HUMID, DIST)
+            WAIT for response from Arduino
+            FORMAT response (e.g., "Temperature is 24°C")
+        ELSE IF command is local (e.g., time):
+            GET system clock
+            FORMAT time as readable string
+        ENDIF
+        SPEAK out the formatted response (Text-to-Speech)
+    ELSE:
+        SPEAK "Sorry, I didn't understand that."
+    ENDIF
+ENDWHILE

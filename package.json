@@ -1,0 +1,20 @@
+{
+  "name": "smart-monitor",
+  "version": "1.0.0",
+  "description": "A local, voice-controlled AI assistant that interacts with an Arduino Uno R3 to monitor real-time room conditions — including temperature, humidity, object distance, and time. Built using Node.js, JavaScript, and Arduino C.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.2.1",
+    "express": "^5.1.0",
+    "nodemon": "^3.1.10",
+    "pg": "^8.16.3",
+    "serialport": "^13.0.0",
+    "socket.io": "^4.8.1"
+  }
+}
